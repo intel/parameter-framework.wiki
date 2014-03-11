@@ -12,6 +12,6 @@ https://github.com/01org/parameter-framework-plugins-alsa
 
 The details to handle Audio HW Codec parameterizing using alsa & tinyalsa plugins are available here:
 
-https://github.com/01org/parameter-framework-plugins-alsa/wiki/Audio-HW-Codec-parameterizing-with-parameter-framework
+https://github.com/01org/parameter-framework-plugins-alsa/wiki/Audio-HW-Codec-parameterizing-with-parameter-framework-through-Alsa-&-TinyAlsa-plugins
 ***
 

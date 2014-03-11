@@ -1,4 +1,4 @@
-Audio HW code vendors are using Alsa framework to write drivers. The Alsa framework allow them to expose "Alsa mixer controls" to control the codec parameters (Volumes, Switches, Processing, Interfaces...)
+Audio HW codec vendors are using Alsa framework to write drivers. The Alsa framework allows them to expose "Alsa mixer controls" to control the codec parameters (Volumes, Switches, Processing, Interfaces...)
 
 Alsa & TinyAlsa plugins have been developped to handle the parameterizing of "Alsa mixer controls" from the parameter-framework.
 

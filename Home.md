@@ -4,7 +4,7 @@ Welcome to the parameter-framework wiki!
 
 ***
 
-Audio HW Codec parameterizig using Alsa and TinyAlsa plugins:
+Audio HW Codec parameterizing using Alsa and TinyAlsa plugins:
 
 https://github.com/01org/parameter-framework/wiki/Audio-HW-Codec-parameterizing-using-alsa-&-tinyalsa-plugins
 

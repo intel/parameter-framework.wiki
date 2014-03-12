@@ -1,6 +1,6 @@
 Welcome to the parameter-framework wiki!
 
-### Please find here some examples and HowTo:
+## Examples and HowTo:
 
 ***
 

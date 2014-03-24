@@ -2,7 +2,7 @@
 Welcome to the parameter-framework wiki!
 
 ## Tutorials
-* [Audio HW-Codec parameterizing using alsa & tinyalsa plugins](https://github.com/01org/parameter-framework/wiki/Audio-HW-Codec-parameterizing-using-alsa-&-tinyalsa-plugins)
+* [Use Alsa & Tinyalsa plugins to parameterize HW-Codec](https://github.com/01org/parameter-framework-plugins-alsa/wiki#tutorials)
 
-## Plugins
+## Plugin projects
 * [Alsa & Tinyalsa](https://github.com/01org/parameter-framework-plugins-alsa)

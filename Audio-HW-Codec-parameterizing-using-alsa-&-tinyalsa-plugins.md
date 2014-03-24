@@ -1,3 +1,4 @@
+# Use Alsa & Tinyalsa plugins to parameterize Audio HW codec
 Audio HW codec vendors are using Alsa framework to write drivers for their sound card. The Alsa framework allows them to expose:
 
 - "Alsa mixer controls" to control the sound card parameters (Volumes, Switches, Processing, Interfaces...)

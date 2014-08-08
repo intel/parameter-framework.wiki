@@ -2,6 +2,8 @@
 Welcome to the <span style="color:red;">parameter-framework</span> wiki!
 
 ## Tutorials
+* [Getting started](https://github.com/01org/parameter-framework/wiki/GettingStarted)
+* [Modifying the example](https://github.com/01org/parameter-framework/wiki/ModifyingTheExample)
 * [Use Alsa & Tinyalsa plugins to parameterize HW-Codec](https://github.com/01org/parameter-framework-plugins-alsa/wiki#tutorials)
 * [Sample files for tutorials](https://github.com/01org/parameter-framework-samples)
 

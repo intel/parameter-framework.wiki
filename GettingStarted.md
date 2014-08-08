@@ -82,7 +82,7 @@ make && make install
 
 Those sample .xml files contain the configuration required to run the example.
 Note that we are not going to take a look at the .xml files in this tutorial.
-This will be the topic of the [second tutorial](TODO)
+This will be the topic of the [second tutorial](https://github.com/01org/parameter-framework/wiki/ModifyingTheExample)
 
 After that, you should be able to run your virtual platform:
 

@@ -60,7 +60,7 @@ It is required that the different commands know the library path as well.
 Give that information to your system via the `LD_LIBRARY_PATH` variable.
 
 ```{.bash}
-LD_LIBRARY_PATH="${LD_LIBRARY_PATH}:/home/user:pfw_installed/lib/"
+LD_LIBRARY_PATH="${LD_LIBRARY_PATH}:/home/user/pfw_installed/lib/"
 ```
 
 

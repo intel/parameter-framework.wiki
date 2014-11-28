@@ -13,5 +13,6 @@ Welcome to the <span style="color:red;">parameter-framework</span> wiki!
 
 ## Profiling
 A memory profiling of the parameter-framework has been performed using Valgrind's Massif tool. Here is the corresponding visualization:
+![Massif visualization of the memory allocated by parameter-framework](https://github.com/01org/parameter-framework-samples/blob/master/core-tutorial/GettingStartedMassif.png)
 
 

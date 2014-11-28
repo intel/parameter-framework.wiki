@@ -11,3 +11,7 @@ Welcome to the <span style="color:red;">parameter-framework</span> wiki!
 * [Alsa & Tinyalsa](https://github.com/01org/parameter-framework-plugins-alsa)
 * [Filesystem](https://github.com/01org/parameter-framework-plugins-filesystem)
 
+## Profiling
+A memory profiling of the parameter-framework has been performed using Valgrind's Massif tool. Here is the corresponding visualization:
+
+

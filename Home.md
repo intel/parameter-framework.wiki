@@ -19,7 +19,7 @@ Here is the corresponding visualization:
 
 Obtained using:
 ```bash
- valgrind --tool=massif --time-unit=ms --detailed-freq=1 --depth=100 \
+valgrind --tool=massif --time-unit=ms --detailed-freq=1 --depth=100 \
 test-platform ~/pfw_example ParameterFrameworkConfiguration.xml & \
 sleep 0.4; sh ../../pfw_example/run_tuto.sh 
 ```

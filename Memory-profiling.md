@@ -1,16 +1,16 @@
 
 A memory profiling of the parameter-framework has been performed using Valgrind's Massif tool while running the [Getting started](https://github.com/01org/parameter-framework/wiki/GettingStarted) tutorial.
-Here is the corresponding visualization:
+Here its visualization using [Massif Visualizer](https://projects.kde.org/projects/extragear/sdk/massif-visualizer):
 
 ![Massif visualization of the memory allocated by parameter-framework](https://github.com/01org/parameter-framework-samples/blob/master/core-tutorial/GettingStartedMassif.png)
 
 Obtained using:
 ```bash
 valgrind --tool=massif --time-unit=ms --detailed-freq=1 --depth=100 \
-test-platform ~/pfw_example ParameterFrameworkConfiguration.xml & \
-sleep 0.4; sh ../../pfw_example/run_tuto.sh 
+test-platform ~/pfw_example/ParameterFrameworkConfiguration.xml & \
+sleep 0.4; sh run_tuto.sh 
 ```
-run_tuto.sh contains:
+`run_tuto.sh` contains:
 ```bash
 remote-process localhost 5001 createExclusiveSelectionCriterionFromStateList Mood mad sad glad
 sleep 0.1

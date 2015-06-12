@@ -34,7 +34,7 @@ The peak is **15.1KiB** + 3.6KiB extra.
 `<phase>=1`, `<nb of additional criteria>=0`
 ![Phase 0](https://github.com/01org/parameter-framework/blob/gh-pages/hosting/memory-profiling/phase1-0.png)
 
-The peak is at **16.1KiB** + 3.8KiB extra.
+The peak is at **15.8KiB** + 3.8KiB extra.
 
 ### Phase 2
 `<phase>=2`, `<nb of additional criteria>=0`
@@ -56,3 +56,17 @@ This result depends on the contents of the Structure and Settings files and will
 ![Phase 0](https://github.com/01org/parameter-framework/blob/gh-pages/hosting/memory-profiling/phase3.png)
 
 The results are almost the same as phase 2.
+
+## Cost of Criteria
+
+We can also run phase 1 with an increasing number of additional criteria. The results are summed up in this table:
+
+| additional criteria |       memory used |
+|:-------------------:|------------------:|
+| 0                   | **15.8KiB** + 3.8 |
+| 1                   | **16.1KiB** + 3.9 |
+| 2                   | **16.3KiB** + 3.9 |
+| 10                  | **17.4KiB** + 4.0 |
+| 20                  | **18.7KiB** + 4.2 |
+
+This would indicate the the cost of a criterion is roughly **140B** and that the cost of `n` criteria has a space complexity of `O(n)`. **This does not include** the cost of the criterion type. By subtracting the results of phase 0 to the results of  phase 1, We can see that 2 criteria + 2 criteria types cost in total 0.7KiB (=720B).

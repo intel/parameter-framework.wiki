@@ -1,7 +1,7 @@
 A memory profiling of the parameter-framework has been performed using Valgrind's Massif tool while running the [Getting started](https://github.com/01org/parameter-framework/wiki/GettingStarted) tutorial.
 
 ## Methodology
-It was run under various conditions using a sample client you can find [in this commit](dawagner@9e95eb081a72f12ddbf0022a2e98bb58ff535d9c). Massif can measure both the heap and the stacks but we only measured the heap.
+It was run under various conditions using **a sample client you can find [in this commit]**(dawagner@9e95eb081a72f12ddbf0022a2e98bb58ff535d9c). Massif can measure both the heap and the stacks but we only measured the heap.
 
 4 phases of the Parameter Framework's lifecycle have been tested:
 
@@ -16,7 +16,7 @@ The results below can be reproduced with:
 
     valgrind --tool=massif --time-unit=B pfw-memory-profiling ./ParameterFrameworkConfiguration.xml <phase> <nb of additional criteria>
 
-`--time-unit=B` is useful for short-lived programs because the "time" axis increases whenever memory is allocated on the stack or the heap. `--time-unit=i`. Keep in mind that the horizontal axis *is not related* to the elapsed time.
+`pfw-memory-profiling` is the sample client described at the beginning; `--time-unit=B` is useful for short-lived programs because the "time" axis increases whenever memory is allocated on the stack or the heap; `--time-unit=i`. Keep in mind that the horizontal axis *is not related* to the elapsed time.
 
 The screenshots are obtained with [Massif Visualizer](https://projects.kde.org/projects/extragear/sdk/massif-visualizer).
 

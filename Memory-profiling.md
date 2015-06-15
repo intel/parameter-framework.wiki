@@ -20,7 +20,7 @@ The results below can be reproduced with:
 
 The screenshots are obtained with [Massif Visualizer](https://projects.kde.org/projects/extragear/sdk/massif-visualizer).
 
-## Results
+## Results (v2.6.0)
 
 For each phase, we give the heap cost in **KiB** because that's massif's unit (reminder: 1KiB == 1024B) and the "extra heap cost" which is the allocation overhead, see the [Massif manual](http://valgrind.org/docs/manual/ms-manual.html#ms-manual.thesnapshotdetails). **Please note**: unfortunately, the vertical axis is in bytes (e.g. 100000B == 97.7KiB).
 

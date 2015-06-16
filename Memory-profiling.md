@@ -14,7 +14,7 @@ The cost of criteria has also been tested by benchmarking phase 1 with different
 
 The results below can be reproduced with:
 
-    valgrind --tool=massif --time-unit=B pfw-memory-profiling ./ParameterFrameworkConfiguration.xml <phase> <nb of additional criteria>
+    valgrind --tool=massif --time-unit=B --detailed-freq=1 --max-snapshots=200 pfw-memory-profiling ./ParameterFrameworkConfiguration.xml <phase> <nb of additional criteria>
 
 `pfw-memory-profiling` is the sample client described at the beginning; `--time-unit=B` is useful for short-lived programs because the "time" axis increases whenever memory is allocated on the stack or the heap; `--time-unit=i`. Keep in mind that the horizontal axis *is not related* to the elapsed time.
 

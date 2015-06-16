@@ -1,7 +1,7 @@
 A memory profiling of the parameter-framework has been performed using Valgrind's Massif tool while running the [Getting started](https://github.com/01org/parameter-framework/wiki/GettingStarted) tutorial. In order to reproduce the results, you should install the samples as well as the Parameter Framework and the sample described below.
 
 ## Methodology
-It was run under various conditions using **a sample client you can find [in this commit](dawagner@9e95eb081a72f12ddbf0022a2e98bb58ff535d9c)**. Massif can measure both the heap and the stacks but we only measured the heap.
+It was run under various conditions using **a sample client you can find [in this commit](https://github.com/dawagner/parameter-framework/commit/0a44935640534a63f8757dfafd43c1ba50e58282)**. Massif can measure both the heap and the stacks but we only measured the heap.
 
 4 phases of the Parameter Framework's lifecycle have been tested:
 

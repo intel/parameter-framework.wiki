@@ -10,3 +10,4 @@ To be done by maintainers before each release:
 Right after each release:
 
 - Update the compatibility matrix of [ALSA](https://github.com/01org/parameter-framework-plugins-alsa/wiki/Compatibility-Matrix) and [FileSystem](https://github.com/01org/parameter-framework-plugins-filesystem/wiki#compatibility-matrix) plugins.
+- Update the doxygen: run `make doc` and put the results in the `gh-pages` branch (TODO: give a more complete explanation).

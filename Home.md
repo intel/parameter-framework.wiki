@@ -5,6 +5,7 @@ Welcome to the <span style="color:red;">parameter-framework</span> wiki!
 
 * See the doxygen [here](http://01org.github.io/parameter-framework/doc/annotated.html).
 * See [test-platform](https://github.com/01org/parameter-framework/blob/master/test/test-platform/TestPlatform.cpp) as sample parameter-framework client.
+* There are `README` files in almost all subdirectories of the project; they contain useful information.
 
 ## Tutorials
 * [Getting started](https://github.com/01org/parameter-framework/wiki/GettingStarted)

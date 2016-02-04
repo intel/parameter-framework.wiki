@@ -1,7 +1,6 @@
 To be done by maintainers before each release:
 
 - The target commit for the release has passed the CI;
-- Version number in `ParameterMgr.h` is correct/aligned with the upcoming release number;
 - Quality Assurance:
   - [Static Analysis](https://scan.coverity.com/projects/4107) has been run and shows no regression;
   - [Code Coverage](https://coveralls.io/github/01org/parameter-framework) is comparable or better than the previous release;

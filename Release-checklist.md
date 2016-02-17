@@ -3,7 +3,7 @@ To be done by maintainers before each release:
 - The target commit for the release has passed the CI;
 - Quality Assurance:
   - [Static Analysis](https://scan.coverity.com/projects/4107) has been run and shows no regression;
-  - [Code Coverage](https://coveralls.io/github/01org/parameter-framework) is comparable or better than the previous release;
+  - [Code Coverage](https://codecov.io/github/01org/parameter-framework?branch=master) is comparable or better than the previous release;
 - The release note is complete and ready to be published.
 
 Right after each release:

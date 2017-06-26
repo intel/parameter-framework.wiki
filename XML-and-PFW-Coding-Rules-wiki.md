@@ -1,4 +1,4 @@
-# Parameter-framework XML Coding Rules wiki
+# Parameter-framework XML and PFW Coding Rules wiki
 
 ## General
 

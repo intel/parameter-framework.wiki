@@ -19,3 +19,7 @@ Welcome to the <span style="color:red;">parameter-framework</span> wiki!
 
 ## Profiling
 * [Memory profiling](https://github.com/01org/parameter-framework/wiki/Memory-profiling)
+
+## XML and PFW coding rules
+* [Configuration Files Coding Rules](https://github.com/01org/parameter-framework/wiki/XML-and-PFW-Coding-Rules-wiki)
+
